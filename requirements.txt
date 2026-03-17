@@ -1,0 +1,4 @@
+# GIM-15 Validation Suite Dependencies
+numpy>=1.24
+scipy>=1.10
+python-dotenv>=1.0

@@ -1,0 +1,630 @@
+{
+  "suite": "GIM-15 Validation",
+  "model_version": "GIM-15",
+  "timestamp": "2026-03-17T22:02:36.724297+00:00",
+  "total_tests": 17,
+  "passed": 7,
+  "warned": 5,
+  "failed": 5,
+  "errors": 0,
+  "elapsed_seconds": 94.56,
+  "results": [
+    {
+      "test_id": "Q1",
+      "model_version": "GIM-15",
+      "timestamp": "2026-03-17T22:01:09.626728+00:00",
+      "status": "PASS",
+      "metrics": {
+        "scale_factor_count": 57,
+        "mean": 0.8297,
+        "stdev": 0.1219,
+        "cv": 0.147,
+        "flagged_high": 0,
+        "flagged_low": 0,
+        "perturbation_bounded_pct": 1.0
+      },
+      "flagged_items": [],
+      "notes": "",
+      "details": {
+        "perturbation_results": [
+          {
+            "agent": "SGP",
+            "direction": "up",
+            "div_t1": 0.0,
+            "div_t5": 0.01026,
+            "damping": null
+          },
+          {
+            "agent": "SGP",
+            "direction": "down",
+            "div_t1": 0.0,
+            "div_t5": 0.015098,
+            "damping": null
+          },
+          {
+            "agent": "CHE",
+            "direction": "up",
+            "div_t1": 0.0,
+            "div_t5": 0.01023,
+            "damping": null
+          },
+          {
+            "agent": "CHE",
+            "direction": "down",
+            "div_t1": 0.0,
+            "div_t5": 0.015065,
+            "damping": null
+          },
+          {
+            "agent": "USA",
+            "direction": "up",
+            "div_t1": 0.0,
+            "div_t5": 0.006304,
+            "damping": null
+          },
+          {
+            "agent": "USA",
+            "direction": "down",
+            "div_t1": 0.0,
+            "div_t5": 0.009348,
+            "damping": null
+          },
+          {
+            "agent": "ISR",
+            "direction": "up",
+            "div_t1": 0.0,
+            "div_t5": 0.006935,
+            "damping": null
+          },
+          {
+            "agent": "ISR",
+            "direction": "down",
+            "div_t1": 0.0,
+            "div_t5": 0.010271,
+            "damping": null
+          },
+          {
+            "agent": "DNK",
+            "direction": "up",
+            "div_t1": 0.0,
+            "div_t5": 0.009882,
+            "damping": null
+          },
+          {
+            "agent": "DNK",
+            "direction": "down",
+            "div_t1": 0.0,
+            "div_t5": 0.014561,
+            "damping": null
+          }
+        ]
+      },
+      "gim14_comparison": {
+        "cv": 0.15,
+        "status": "PASS"
+      },
+      "elapsed_seconds": 7.48
+    },
+    {
+      "test_id": "Q10",
+      "model_version": "GIM-15",
+      "timestamp": "2026-03-17T22:01:09.636192+00:00",
+      "status": "WARN",
+      "metrics": {},
+      "flagged_items": [],
+      "notes": "gim.core.equilibrium_runner not importable",
+      "elapsed_seconds": 0.0
+    },
+    {
+      "test_id": "Q13",
+      "model_version": "GIM-15",
+      "timestamp": "2026-03-17T22:01:09.673043+00:00",
+      "status": "FAIL",
+      "metrics": {
+        "fx_mechanism_found": false,
+        "fx_module": null,
+        "max_gdppc_loss": 0.0045,
+        "crisis_duration_years": 0
+      },
+      "flagged_items": [],
+      "notes": "",
+      "elapsed_seconds": 0.04
+    },
+    {
+      "test_id": "Q2",
+      "model_version": "GIM-15",
+      "timestamp": "2026-03-17T22:01:09.864291+00:00",
+      "status": "PASS",
+      "metrics": {
+        "damage_curve": {
+          "1.0": 0.997639,
+          "1.5": 0.9925,
+          "2.0": 0.979639,
+          "2.5": 0.963312,
+          "3.0": 0.946067,
+          "3.5": 0.926502,
+          "4.0": 0.904
+        },
+        "damage_at_3c": 0.053933,
+        "gdp_benefit_diff_10yr": 0.006775
+      },
+      "flagged_items": [],
+      "notes": "",
+      "gim14_comparison": {
+        "damage_at_3c": 0.054,
+        "status": "PASS"
+      },
+      "elapsed_seconds": 0.19
+    },
+    {
+      "test_id": "Q3",
+      "model_version": "GIM-15",
+      "timestamp": "2026-03-17T22:01:09.866102+00:00",
+      "status": "FAIL",
+      "metrics": {
+        "prompt_length_chars": 6133,
+        "conservative_phrases_found": [
+          "use sparingly"
+        ],
+        "max_spending_bound": 0.8,
+        "llm_temperature": null,
+        "constraint_formula_snippet": "not inspectable"
+      },
+      "flagged_items": [],
+      "notes": "",
+      "gim14_comparison": {
+        "status": "PASS",
+        "note": "GIM-14 was too conservative (0.13% GDP divergence)"
+      },
+      "elapsed_seconds": 0.0
+    },
+    {
+      "test_id": "Q4",
+      "model_version": "GIM-15",
+      "timestamp": "2026-03-17T22:01:09.905312+00:00",
+      "status": "PASS",
+      "metrics": {
+        "gdp_divergence": 0.0,
+        "note": "STEP_ORDER not exposed; ran identical baseline (div=0 expected)"
+      },
+      "flagged_items": [],
+      "notes": "",
+      "gim14_comparison": {
+        "status": "PASS"
+      },
+      "elapsed_seconds": 0.04
+    },
+    {
+      "test_id": "Q5",
+      "model_version": "GIM-15",
+      "timestamp": "2026-03-17T22:01:10.087108+00:00",
+      "status": "FAIL",
+      "metrics": {
+        "DEBT_CRISIS_GDP_MULT": 0.93,
+        "DEBT_CRISIS_DEBT_MULT": 0.6,
+        "crisis_persistence": [
+          {
+            "initial_debt_gdp": 1.25,
+            "crisis_years_per_step": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "max_consecutive": 0
+          },
+          {
+            "initial_debt_gdp": 1.5,
+            "crisis_years_per_step": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "max_consecutive": 0
+          },
+          {
+            "initial_debt_gdp": 1.8,
+            "crisis_years_per_step": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "max_consecutive": 0
+          },
+          {
+            "initial_debt_gdp": 2.0,
+            "crisis_years_per_step": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "max_consecutive": 0
+          },
+          {
+            "initial_debt_gdp": 2.5,
+            "crisis_years_per_step": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "max_consecutive": 0
+          },
+          {
+            "initial_debt_gdp": 3.0,
+            "crisis_years_per_step": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "max_consecutive": 0
+          }
+        ]
+      },
+      "flagged_items": [],
+      "notes": "",
+      "gim14_comparison": {
+        "status": "PASS",
+        "note": "GIM-14 crisis cleared in 1 step at debt/GDP=1.25"
+      },
+      "elapsed_seconds": 0.18
+    },
+    {
+      "test_id": "Q6",
+      "model_version": "GIM-15",
+      "timestamp": "2026-03-17T22:01:10.087780+00:00",
+      "status": "WARN",
+      "metrics": {},
+      "flagged_items": [],
+      "notes": "gim.core.game_runner not importable",
+      "elapsed_seconds": 0.0
+    },
+    {
+      "test_id": "Q7",
+      "model_version": "GIM-15",
+      "timestamp": "2026-03-17T22:01:10.158461+00:00",
+      "status": "PASS",
+      "metrics": {
+        "initial_trade_intensity": 0.5,
+        "final_trade_intensity": 0.4393,
+        "recovery_ratio": 0.8785
+      },
+      "flagged_items": [],
+      "notes": "",
+      "gim14_comparison": {
+        "status": "structural finding",
+        "note": "GIM-14 had no recovery mechanism"
+      },
+      "elapsed_seconds": 0.07
+    },
+    {
+      "test_id": "Q8",
+      "model_version": "GIM-15",
+      "timestamp": "2026-03-17T22:01:10.189303+00:00",
+      "status": "PASS",
+      "metrics": {
+        "timeline": [
+          {
+            "step": 0,
+            "interest_rate": null,
+            "credit_zone": "investment"
+          },
+          {
+            "step": 1,
+            "interest_rate": null,
+            "credit_zone": "investment"
+          },
+          {
+            "step": 2,
+            "interest_rate": null,
+            "credit_zone": "investment"
+          },
+          {
+            "step": 3,
+            "interest_rate": null,
+            "credit_zone": "investment"
+          },
+          {
+            "step": 4,
+            "interest_rate": null,
+            "credit_zone": "investment"
+          },
+          {
+            "step": 5,
+            "interest_rate": null,
+            "credit_zone": "investment"
+          }
+        ],
+        "lag_detected": false
+      },
+      "flagged_items": [],
+      "notes": "",
+      "gim14_comparison": {
+        "status": "PASS",
+        "note": "1-year lag documented"
+      },
+      "elapsed_seconds": 0.03
+    },
+    {
+      "test_id": "Q9",
+      "model_version": "GIM-15",
+      "timestamp": "2026-03-17T22:01:10.190094+00:00",
+      "status": "WARN",
+      "metrics": {},
+      "flagged_items": [],
+      "notes": "gim.core.scenario_compiler not importable",
+      "elapsed_seconds": 0.0
+    },
+    {
+      "test_id": "T1",
+      "model_version": "GIM-15",
+      "timestamp": "2026-03-17T22:02:31.498109+00:00",
+      "status": "PASS",
+      "metrics": {
+        "total_perturbations": 120,
+        "max_amp_ratio": 1.0924,
+        "mean_amp_ratio": 0.1855,
+        "flagged_count": 0
+      },
+      "flagged_items": [],
+      "notes": "",
+      "details": {
+        "top_10_rows": [
+          {
+            "agent": "FIN",
+            "field": "economy.gdp",
+            "dir": "up",
+            "div_t5": 0.010924,
+            "amp_ratio": 1.0924
+          },
+          {
+            "agent": "FIN",
+            "field": "economy.gdp",
+            "dir": "down",
+            "div_t5": 0.010905,
+            "amp_ratio": 1.0905
+          },
+          {
+            "agent": "PRT",
+            "field": "economy.gdp",
+            "dir": "up",
+            "div_t5": 0.010622,
+            "amp_ratio": 1.0622
+          },
+          {
+            "agent": "PRT",
+            "field": "economy.gdp",
+            "dir": "down",
+            "div_t5": 0.01061,
+            "amp_ratio": 1.061
+          },
+          {
+            "agent": "JPN",
+            "field": "economy.gdp",
+            "dir": "up",
+            "div_t5": 0.010548,
+            "amp_ratio": 1.0548
+          },
+          {
+            "agent": "DEU",
+            "field": "economy.gdp",
+            "dir": "up",
+            "div_t5": 0.010545,
+            "amp_ratio": 1.0545
+          },
+          {
+            "agent": "JPN",
+            "field": "economy.gdp",
+            "dir": "down",
+            "div_t5": 0.010537,
+            "amp_ratio": 1.0537
+          },
+          {
+            "agent": "DEU",
+            "field": "economy.gdp",
+            "dir": "down",
+            "div_t5": 0.010535,
+            "amp_ratio": 1.0535
+          },
+          {
+            "agent": "IND",
+            "field": "economy.gdp",
+            "dir": "up",
+            "div_t5": 0.010422,
+            "amp_ratio": 1.0422
+          },
+          {
+            "agent": "IND",
+            "field": "economy.gdp",
+            "dir": "down",
+            "div_t5": 0.010414,
+            "amp_ratio": 1.0414
+          }
+        ]
+      },
+      "gim14_comparison": {
+        "max_amp": 1.09,
+        "mean_amp": 0.19,
+        "status": "PASS"
+      },
+      "elapsed_seconds": 81.32
+    },
+    {
+      "test_id": "T10",
+      "model_version": "GIM-15",
+      "timestamp": "2026-03-17T22:02:31.625979+00:00",
+      "status": "WARN",
+      "metrics": {},
+      "flagged_items": [],
+      "notes": "gim.core.game_runner not importable",
+      "elapsed_seconds": 0.12
+    },
+    {
+      "test_id": "T2",
+      "model_version": "GIM-15",
+      "timestamp": "2026-03-17T22:02:36.335290+00:00",
+      "status": "FAIL",
+      "metrics": {
+        "params_tested": 8,
+        "sensitivity_matrix": [
+          {
+            "param": "GINI_FISCAL_SENS",
+            "S_global_gdp": 0.0,
+            "S_avg_trust": 0.0,
+            "S_avg_tension": 0.0,
+            "S_co2": 0.0,
+            "S_distressed": 0.0,
+            "max_S": 0.0
+          },
+          {
+            "param": "CRISK_TEMP_SENSITIVITY",
+            "S_global_gdp": 0.0,
+            "S_avg_trust": 0.0,
+            "S_avg_tension": 0.0,
+            "S_co2": 0.0,
+            "S_distressed": 0.0,
+            "max_S": 0.0
+          },
+          {
+            "param": "STRUCTURAL_TRANSITION_POLICY_SENS",
+            "S_global_gdp": 0.0,
+            "S_avg_trust": 0.0,
+            "S_avg_tension": 0.0,
+            "S_co2": 0.0,
+            "S_distressed": 0.0,
+            "max_S": 0.0
+          },
+          {
+            "param": "DAMAGE_QUAD_COEFF",
+            "S_global_gdp": 0.01308,
+            "S_avg_trust": 2e-05,
+            "S_avg_tension": 4e-06,
+            "S_co2": 0.00024,
+            "S_distressed": 0.0,
+            "max_S": 0.01308
+          },
+          {
+            "param": "TRUST_TENSION_SENS",
+            "S_global_gdp": 1.5e-05,
+            "S_avg_trust": 0.019277,
+            "S_avg_tension": 0.004294,
+            "S_co2": 0.0,
+            "S_distressed": 0.0,
+            "max_S": 0.019277
+          },
+          {
+            "param": "DEBT_SPREAD_QUADRATIC",
+            "S_global_gdp": 0.00087,
+            "S_avg_trust": 0.023156,
+            "S_avg_tension": 0.033699,
+            "S_co2": 1.6e-05,
+            "S_distressed": 0.0,
+            "max_S": 0.033699
+          },
+          {
+            "param": "EVENT_MAX_EXTRA_PROB",
+            "S_global_gdp": 0.0,
+            "S_avg_trust": 0.0,
+            "S_avg_tension": 0.0,
+            "S_co2": 0.0,
+            "S_distressed": 0.0,
+            "max_S": 0.0
+          },
+          {
+            "param": "SAVINGS_STABILITY_SENS",
+            "S_global_gdp": 0.095882,
+            "S_avg_trust": 0.000135,
+            "S_avg_tension": 2.5e-05,
+            "S_co2": 0.001423,
+            "S_distressed": 0.0,
+            "max_S": 0.095882
+          }
+        ],
+        "extreme_events_gdp_diff": -0.005936
+      },
+      "flagged_items": [],
+      "notes": "",
+      "gim14_comparison": {
+        "status": "FAIL",
+        "note": "Only 1/8 params had S>0.05 in GIM-14"
+      },
+      "elapsed_seconds": 4.71
+    },
+    {
+      "test_id": "T3",
+      "model_version": "GIM-15",
+      "timestamp": "2026-03-17T22:02:36.503566+00:00",
+      "status": "FAIL",
+      "metrics": {
+        "argentina": {
+          "crisis_duration": 0,
+          "cumulative_gdp_loss": 0.0003,
+          "gini_increase_points": 0.0,
+          "D1_pass": false,
+          "D2_pass": false,
+          "D3_pass": false
+        },
+        "turkey": {
+          "max_gdppc_loss": 0.0036,
+          "stress_duration": 0,
+          "D5_pass": false,
+          "D6_pass": false
+        }
+      },
+      "flagged_items": [],
+      "notes": "",
+      "gim14_comparison": {
+        "status": "FAIL",
+        "argentina_cum_loss": 0.326,
+        "turkey": "not testable (no FX mechanism)"
+      },
+      "elapsed_seconds": 0.17
+    },
+    {
+      "test_id": "T4",
+      "model_version": "GIM-15",
+      "timestamp": "2026-03-17T22:02:36.722491+00:00",
+      "status": "PASS",
+      "metrics": {
+        "mean_trust_asym_t10": 0.0172,
+        "max_trust_asym_t10": 0.1308,
+        "median_trade_decay": 0.899,
+        "severe_decay_fraction": 0.0,
+        "pairs_analyzed": 380
+      },
+      "flagged_items": [],
+      "notes": "",
+      "gim14_comparison": {
+        "status": "WARN",
+        "max_trust_asym": 0.38
+      },
+      "elapsed_seconds": 0.22
+    },
+    {
+      "test_id": "T5",
+      "model_version": "GIM-15",
+      "timestamp": "2026-03-17T22:02:36.724245+00:00",
+      "status": "WARN",
+      "metrics": {},
+      "flagged_items": [],
+      "notes": "gim.core.game_runner not importable",
+      "elapsed_seconds": 0.0
+    }
+  ]
+}
